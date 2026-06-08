@@ -1,0 +1,14 @@
+/* إصلاحات وتناسق الخريطة مع الديزاين المظلم */
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  background-color: #0b0e14 !important;
+}
+.leaflet-control-zoom-in, .leaflet-control-zoom-out {
+  background-color: #161b22 !important;
+  color: #ffc107 !important;
+  border: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+.leaflet-bar {
+  border: none !important;
+}
